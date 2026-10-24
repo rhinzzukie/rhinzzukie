@@ -6,37 +6,23 @@
 <!-- Typing animation banner -->
 <h1 align="center">IDA BAGUS KADE ARTHA DHARMAYASA</h1>
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=500&color=00F7FF&center=true&vCenter=true&width=500&lines=Hello+World!;I'm+Rhinzzukie;Still+Learning" />
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=500&color=FF00FF&center=true&vCenter=true&width=500&lines=Hello+World!;I'm+Rhinzzukie;Still+Learning" />
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=2500&pause=500&color=00FFAA&center=true&vCenter=true&width=500&lines=Hello+World!;I'm+Rhinzzukie;Still+Learning" />
-</p>
 
 </div>
 
----
 
-## 🧠 About Me
 
-- 🎓 Computer Science student at **UNDIKSHA**
-- ☕ Currently learning **Java OOP** & building cool stuff
-- 💻 Writing code in **Java, C, and Python**
-- 🌱 Learning step by step, focusing on fundamentals & real projects
-- 🔥 Training arc is in progress...
-
----
-
-## ⚙️ Tech Stack
+## Tech Stack
 
 <div align="center">
 
-### 🖥️ Languages
+### Languages
 <img src="https://skillicons.dev/icons?i=java" height="60" alt="Java" title="Java"/>
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=c" height="60" alt="C" title="C"/>
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=python" height="60" alt="Python" title="Python"/>
 
-### 🛠️ Tools
+### Tools
 <img src="https://skillicons.dev/icons?i=git" height="60" alt="Git" title="Git"/>
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=github" height="60" alt="GitHub" title="GitHub"/>
@@ -45,19 +31,11 @@
 
 </div>
 
----
-
-## 🎯 Philosophy
-
-> *"Even slow progress is still progress."* ✈️  
-> *Training arc is in progress...*
-
----
 
 
 </div>
 
-### 💻 Language Usage
+### Language Usage
 
 <div align="center">
 
@@ -65,21 +43,9 @@
 ![Java](https://img.shields.io/badge/Java-25%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-15%25-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
 
-</div>
 
-<div align="center">
 
-```
-C          ██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   25%
-Java       ██████████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   25%
-Python     ██████░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░░   15%
-```
-
-</div>
-
----
-
-## 🌐 Social Media & Community
+##  Social Media & Community
 
 <div align="center">
 
