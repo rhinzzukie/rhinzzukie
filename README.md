@@ -24,12 +24,6 @@
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=python" height="60" alt="Python" title="Python"/>
 
-### Tools
-<img src="https://skillicons.dev/icons?i=git" height="60" alt="Git" title="Git"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=github" height="60" alt="GitHub" title="GitHub"/>
-&nbsp;&nbsp;
-<img src="https://skillicons.dev/icons?i=vscode" height="60" alt="VS Code" title="VS Code"/>
 
 </div>
 
