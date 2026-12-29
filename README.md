@@ -20,6 +20,8 @@
 &nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=c" height="60" alt="C" title="C"/>
 &nbsp;&nbsp;
+<img src="https://skillicons.dev/icons?i=c++" height="60" alt="C++" title="C++"/>
+&nbsp;&nbsp;
 <img src="https://skillicons.dev/icons?i=python" height="60" alt="Python" title="Python"/>
 
 ### Tools
