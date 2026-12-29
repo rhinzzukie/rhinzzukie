@@ -25,17 +25,6 @@
 <img src="https://skillicons.dev/icons?i=python" height="60" alt="Python" title="Python"/>
 
 
-##  Social Media & Community
-
-<div align="center">
-
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=for-the-badge&logo=Instagram&logoColor=white)](https://instagram.com/rhinzzukie)
-[![Discord](https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/rhinzzukie)
-
-</div>
-
----
-
 <div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=rhinzzukie&color=blueviolet&style=flat-square)
