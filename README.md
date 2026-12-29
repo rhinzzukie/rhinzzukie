@@ -25,22 +25,6 @@
 <img src="https://skillicons.dev/icons?i=python" height="60" alt="Python" title="Python"/>
 
 
-</div>
-
-
-
-</div>
-
-### Language Usage
-
-<div align="center">
-
-![C](https://img.shields.io/badge/C-25%25-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-25%25-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-15%25-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-
-
-
 ##  Social Media & Community
 
 <div align="center">
