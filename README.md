@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="hero-v2.svg" width="100%" alt="Artha Dharmayasa - Computer Science Student based in Bali" />
+  <img src="hero.svg" width="100%" alt="Artha Dharmayasa - Computer Science Student based in Bali" />
 </div>
 
 <p align="center">
