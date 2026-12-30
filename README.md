@@ -13,3 +13,7 @@
 <p align="center">
   <img src="https://skillicons.dev/icons?i=java,c,cpp,python" alt="Java, C, C++, Python" />
 </p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=rhinzzukie&color=ff10d0&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+</p>
